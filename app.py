@@ -9,6 +9,7 @@ app.py  —  RACE Reading Comprehension UI
 Run: streamlit run app.py
 """
 
+import utils.session
 import streamlit as st
 import pandas as pd
 import numpy as np
